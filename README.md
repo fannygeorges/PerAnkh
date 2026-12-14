@@ -11,8 +11,10 @@ Elle lit à voix haute des livres et des articles anciens, préparés à partir 
 
 - **Lecture audio** par la synthèse vocale Google Text-to-Speech, en français, chapitre par chapitre : lecture, pause, reprise, bloc suivant ou précédent, sommaire, retour au bloc en cours.
 - **Bibliothèque** : import d'un livre au format JSON, ou d'un ouvrage complet au format ZIP (texte, illustrations, manifeste, PDF source).
-- **Illustrations** : les planches, figures, photographies et tableaux extraits du PDF s'affichent à leur place dans le texte. Chaque image s'ouvre en grand et se zoome (jusqu'à quatre fois) ; on peut la garder dans ses annotations.
-- **Annotations** : surlignage d'un passage, citation et commentaire, regroupés dans « Mes annotations ».
+- **Illustrations** : les planches, figures, photographies et tableaux extraits du PDF s'affichent à leur place dans le texte. Chaque image s'ouvre en grand et se zoome (jusqu'à quatre fois).
+- **Annotation des passages** : on sélectionne un passage pour le surligner et l'annoter d'un commentaire. Les surlignages sont mémorisés et réapparaissent à chaque réouverture du livre ; chaque annotation garde sa citation et sa référence (chapitre, page du PDF, page imprimée).
+- **Annotation des illustrations** : toute illustration peut être conservée (bouton « Garder ») et commentée ; elle rejoint les annotations avec ses références de page.
+- **Mes annotations** : passages surlignés et illustrations conservées sont réunis, chapitre par chapitre, dans une liste où l'on peut rouvrir une illustration, modifier un commentaire ou supprimer une annotation et son surlignage.
 - **Ajouts de l'IA signalés** : les résumés de chapitres et les descriptions d'images rédigés par une IA sont balisés comme tels et peuvent être masqués (bouton « Commentaires »).
 - **Accès à Gallica** (BnF) : un bouton ouvre Gallica dans le navigateur du téléphone, pour trouver et télécharger le PDF d'un ouvrage à préparer.
 
