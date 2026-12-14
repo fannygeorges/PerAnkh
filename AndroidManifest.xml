@@ -26,7 +26,6 @@
 
         </activity>
         <activity android:name=".BookActivity" android:exported="false" />
-        <activity android:name=".GallicaSearchActivity" android:exported="false" />
     </application>
     <queries>
         <intent>

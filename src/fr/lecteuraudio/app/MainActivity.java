@@ -215,6 +215,13 @@ public class MainActivity extends Activity {
         });
         vueBibliotheque.addView(importerZip);
 
+        Button gallica = new Button(this);
+        gallica.setText("Chercher un livre sur Gallica");
+        gallica.setOnClickListener(v -> startActivity(new Intent(
+            Intent.ACTION_VIEW,
+            android.net.Uri.parse("https://gallica.bnf.fr/"))));
+        vueBibliotheque.addView(gallica);
+
         listeLivres = new ListView(this);
         vueBibliotheque.addView(listeLivres,
             new LinearLayout.LayoutParams(-1, 0, 1f));

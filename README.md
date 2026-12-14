@@ -14,7 +14,7 @@ Elle lit à voix haute des livres et des articles anciens, préparés à partir 
 - **Illustrations** : les planches, figures, photographies et tableaux extraits du PDF s'affichent à leur place dans le texte. Chaque image s'ouvre en grand et se zoome (jusqu'à quatre fois) ; on peut la garder dans ses annotations.
 - **Annotations** : surlignage d'un passage, citation et commentaire, regroupés dans « Mes annotations ».
 - **Ajouts de l'IA signalés** : les résumés de chapitres et les descriptions d'images rédigés par une IA sont balisés comme tels et peuvent être masqués (bouton « Commentaires »).
-- **Recherche dans Gallica** (BnF) depuis l'application.
+- **Accès à Gallica** (BnF) : un bouton ouvre Gallica dans le navigateur du téléphone, pour trouver et télécharger le PDF d'un ouvrage à préparer.
 
 ## Préparation des ouvrages
 
@@ -28,7 +28,6 @@ Un ouvrage de démonstration est fourni dans `echantillon-guaita/` : Stanislas d
 - `AndroidManifest.xml` : déclaration de l'application (Android 5.0 et suivants)
 - `construire-gallica.sh` : construction et signature de l'APK
 - `creer-cle-et-signer.sh` : création d'une clé de signature
-- `ajouter-gallica.sh` : script d'ajout du module de recherche Gallica
 - `echantillon-guaita/` : ouvrage de démonstration
 - `exemples/` : fichier JSON de test minimal
 
