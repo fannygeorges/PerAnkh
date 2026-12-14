@@ -1,6 +1,6 @@
-# Préparer un ouvrage pour le lecteur audio
+# Préparer un ouvrage pour PerAnkh
 
-L'application lit des ouvrages préparés à l'avance à partir de leur PDF d'archives. Cette préparation transforme un scan (souvent un PDF de Gallica, avec une couche de texte issue de la reconnaissance de caractères) en un dossier structuré, prêt à être écouté et regardé.
+PerAnkh lit des ouvrages préparés à l'avance à partir de leur PDF d'archives. Cette préparation transforme un scan (souvent un PDF de Gallica, avec une couche de texte issue de la reconnaissance de caractères) en un dossier structuré, prêt à être écouté et regardé.
 
 ## Ce que produit la préparation
 

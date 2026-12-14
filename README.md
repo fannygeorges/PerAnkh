@@ -1,8 +1,10 @@
-# Lecteur audio
+# PerAnkh
 
-Application Android de lecture audio et d'annotation d'ouvrages numérisés, développée comme prototype de recherche.
+*Per-Ânkh*, la « Maison de vie » : dans l'Égypte ancienne, l'atelier des temples où l'on copiait, conservait et lisait les écrits. Le nom réunit la maison (*per*) et le signe de vie (*ânkh*), souvent décrit comme une clé : une maison où les textes anciens retrouvent une voix.
 
-L'application lit à voix haute des livres et des articles anciens, préparés à partir de leurs PDF d'archives (Gallica notamment), et affiche les illustrations du document au moment où la voix lit le passage qu'elles accompagnent. Elle explore une question simple : que devient un ouvrage illustré lorsqu'il passe de la page à l'écoute, et comment garder l'image dans une lecture faite par l'oreille ?
+PerAnkh est une application Android de lecture audio et d'annotation d'ouvrages numérisés, développée comme prototype de recherche.
+
+Elle lit à voix haute des livres et des articles anciens, préparés à partir de leurs PDF d'archives (Gallica notamment), et affiche les illustrations du document au moment où la voix lit le passage qu'elles accompagnent. Elle explore une question simple : que devient un ouvrage illustré lorsqu'il passe de la page à l'écoute, et comment garder l'image dans une lecture faite par l'oreille ?
 
 ## Fonctionnalités
 
