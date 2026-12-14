@@ -1,4 +1,5 @@
 # PerAnkh
+<p align="center"><img src="logo.png" width="160" alt="Logo PerAnkh"></p>
 
 *Per-Ânkh*, la « Maison de vie » : dans l'Égypte ancienne, l'atelier des temples où l'on copiait, conservait et lisait les écrits. Le nom réunit la maison (*per*) et le signe de vie (*ânkh*), souvent décrit comme une clé : une maison où les textes anciens retrouvent une voix.
 

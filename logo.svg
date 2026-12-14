@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F3F7A"/>
+      <stop offset="1" stop-color="#132a55"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2CF6B"/>
+      <stop offset="0.55" stop-color="#D9A93C"/>
+      <stop offset="1" stop-color="#B9852A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="108" fill="url(#fond)"/>
+  <!-- étoiles des plafonds égyptiens -->
+  <defs><path id="et" d="M0,-9 L2.6,-2.8 L8.6,-2.8 L3.8,1.2 L5.6,7.4 L0,3.6 L-5.6,7.4 L-3.8,1.2 L-8.6,-2.8 L-2.6,-2.8 Z"/></defs>
+  <g fill="#E3B84E" opacity="0.8">
+    <use href="#et" transform="translate(96,96)"/>
+    <use href="#et" transform="translate(416,96)"/>
+    <use href="#et" transform="translate(256,62) scale(0.8)"/>
+  </g>
+  <!-- hiéroglyphe per (O1) : plan de maison ouvert en bas -->
+  <path d="M206,424 L120,424 L120,132 L392,132 L392,424 L306,424"
+        fill="none" stroke="url(#or)" stroke-width="26" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <!-- ânkh -->
+  <g fill="url(#or)">
+    <path fill-rule="evenodd" d="M256,166
+      C292,166 310,196 310,226 C310,252 292,272 274,284 L238,284 C220,272 202,252 202,226 C202,196 220,166 256,166 Z
+      M256,190 C236,190 226,206 226,226 C226,244 238,258 256,268 C274,258 286,244 286,226 C286,206 276,190 256,190 Z"/>
+    <path d="M180,282 L332,282 L332,306 L180,306 Z"/>
+    <path d="M243,300 L269,300 L276,396 L236,396 Z"/>
+  </g>
+</svg>

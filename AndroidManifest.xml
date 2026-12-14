@@ -10,7 +10,7 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <application
+    <application android:icon="@mipmap/ic_launcher"
         android:label="PerAnkh"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:allowBackup="false">
