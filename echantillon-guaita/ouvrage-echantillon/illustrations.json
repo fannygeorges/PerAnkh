@@ -1,0 +1,273 @@
+{
+  "schema": "manifeste-illustrations",
+  "schema_version": 1,
+  "ouvrage_id": "guaita-au-seuil-du-mystere-1890",
+  "elements": [
+    {
+      "id": "illustration-002",
+      "type": "planche",
+      "fichier": "illustrations/illustration-002.png",
+      "titre_original": "",
+      "legende_originale": "",
+      "description_claude": "La planche de la Rose-Croix, reproduite en tête du volume, est une grande figure circulaire. Au centre, dans un disque de lumière, se tient un Christ aux bras étendus, au-dessus d'une colombe. Autour de lui rayonnent des flammes portant des lettres et des noms hébreux, puis un anneau de dix rayons, séparés par des nuées. Au sommet de cet anneau, un petit disque sombre porte une inscription hébraïque, et au bas, un disque clair en porte une autre ; le texte de Guaita les rattache à Aïn-Soph et à Émeth. Une bande circulaire porte une inscription latine, où l'on lit le commandement évangélique d'aimer le Seigneur son Dieu de tout son cœur, de toute son âme, de toutes ses forces et de tout son esprit, et son prochain comme soi-même. Tout en haut de la figure, un triangle renferme des lettres hébraïques. Au bas, une ligne latine nomme Henricus Khunrath et le graveur Paulus van der Doort, d'Anvers.",
+      "commentaire_claude": "Planche hors texte gravée d'après Henry Khunrath, commentée par Guaita dans l'Appendice II. Le commentaire en suit la composition du centre vers la périphérie : le Christ au centre, figure du Verbe ou de l'Adam Kadmôn, les trois sphères, puis les dix rayons séphirothiques.",
+      "pages_sources": [
+        {
+          "page_pdf": 7,
+          "page_imprimee": ""
+        }
+      ],
+      "chapitre_id": "chapitre-005",
+      "bloc_illustration": "chapitre-005-bloc-002",
+      "blocs_associes": [
+        "chapitre-005-bloc-003",
+        "chapitre-005-bloc-004"
+      ],
+      "numero_original": "",
+      "renvoi_original": "« Cette figure est un merveilleux pantacle » (Appendice II)",
+      "statut": "a_verifier",
+      "incertitudes": [
+        "La planche ne porte ni titre ni numéro imprimé : son identification repose sur le commentaire de l'Appendice II.",
+        "La lecture des inscriptions hébraïques des disques (Aïn-Soph, Émeth) s'appuie sur le texte de Guaita, et n'a pas été vérifiée lettre à lettre sur l'image.",
+        "Le texte du graveur est lu sur une ligne de très petits caractères."
+      ]
+    },
+    {
+      "id": "illustration-004",
+      "type": "figure",
+      "fichier": "illustrations/illustration-004.png",
+      "titre_original": "",
+      "legende_originale": "",
+      "description_claude": "Une étoile à cinq branches, tracée d'un seul trait, renferme en son centre une croix latine. Une lettre hébraïque est placée à chacune des cinq pointes. Au sommet se trouve la lettre Schin. Les quatre autres semblent être les lettres du nom Iod-Hé-Vau-Hé, ce qui s'accorde avec le commentaire de Guaita sur le Verbe qui devient Ieschouah.",
+      "commentaire_claude": "Schéma géométrique de l'emblème central de la Rose-Croix, que le texte définit comme « une croix renfermée dans l'étoile flamboyante » : le quaternaire qui trouve son expansion dans le quinaire.",
+      "pages_sources": [
+        {
+          "page_pdf": 112,
+          "page_imprimee": "109"
+        }
+      ],
+      "chapitre_id": "chapitre-005",
+      "bloc_illustration": "chapitre-005-bloc-009",
+      "blocs_associes": [
+        "chapitre-005-bloc-008",
+        "chapitre-005-bloc-010"
+      ],
+      "numero_original": "",
+      "renvoi_original": "« Réduit aux proportions géométriques d'un schéma, il peut se tracer ainsi : »",
+      "statut": "a_verifier",
+      "incertitudes": [
+        "L'identification des quatre lettres hébraïques autres que le Schin est proposée par Claude ; elle est à vérifier sur l'image."
+      ]
+    },
+    {
+      "id": "illustration-005",
+      "type": "tableau",
+      "fichier": "illustrations/illustration-005.png",
+      "titre_original": "Séphiroths. Noms divins qui s'y rapportent",
+      "legende_originale": "",
+      "description_claude": "Tableau imprimé dans le sens de la largeur, en quatre colonnes : la Séphire en hébreu et en translittération, sa traduction, le nom divin en hébreu et en translittération, sa traduction.",
+      "commentaire_claude": "Ce premier tableau met en regard deux séries de dix termes. D'un côté, les dix Séphiroth, c'est-à-dire les dix émanations par lesquelles, selon la Kabbale, l'infini divin se manifeste, depuis Kether, la Couronne, au sommet, jusqu'à Malkouth, le Royaume, à la base. De l'autre, les dix noms que la Bible hébraïque donne à Dieu, chacun rattaché à une Séphire. Ce sont ces noms que Khunrath a gravés en cercle dans la rose flamboyante du pantacle, et Guaita va en proposer, juste après, une interprétation ésotérique, nom par nom. On peut retenir surtout l'ordre de la descente : la Couronne, la Sagesse et l'Intelligence en haut ; la Miséricorde, la Justice et la Beauté au milieu ; puis trois Séphires inférieures, et enfin le Royaume. Une remarque sur les traductions. Pour ces trois Séphires inférieures, le tableau donne : Netzah, l'Éternité ; Hod, le Fondement ; Iesod, la Victoire. Le mot hébreu Netzah peut en effet signifier à la fois la victoire et la pérennité. En revanche, la tradition kabbalistique traduit habituellement Hod par la Gloire ou la Splendeur, et Iesod par le Fondement : ici, les sens paraissent intervertis. Le deuxième tableau, un peu plus loin, les donnera autrement.",
+      "transcription": [
+        {
+          "sephire": "Kether",
+          "sens": "La Couronne",
+          "nom_divin": "Aeïe",
+          "traduction": "L'Être"
+        },
+        {
+          "sephire": "Hochmah",
+          "sens": "La Sagesse",
+          "nom_divin": "Iah",
+          "traduction": "Iah"
+        },
+        {
+          "sephire": "Binah",
+          "sens": "L'Intelligence",
+          "nom_divin": "Ihôah",
+          "traduction": "Jéhovah, l'Éternel"
+        },
+        {
+          "sephire": "Hesed",
+          "sens": "La Miséricorde",
+          "nom_divin": "El",
+          "traduction": "El"
+        },
+        {
+          "sephire": "Geburah",
+          "sens": "La Justice",
+          "nom_divin": "Élohim Gibbor",
+          "traduction": "Élohim Gibbor"
+        },
+        {
+          "sephire": "Tiphereth",
+          "sens": "La Beauté",
+          "nom_divin": "Éloha",
+          "traduction": "Éloha"
+        },
+        {
+          "sephire": "Netzah",
+          "sens": "L'Éternité",
+          "nom_divin": "Élohim Tsébaoth",
+          "traduction": "Élohim Sabaoth"
+        },
+        {
+          "sephire": "Hod",
+          "sens": "Le Fondement",
+          "nom_divin": "Ihôah Tsébaoth",
+          "traduction": "Jéhovah Sabaoth, Dieu des armées"
+        },
+        {
+          "sephire": "Iesod",
+          "sens": "La Victoire",
+          "nom_divin": "Shaddaï",
+          "traduction": "Le Tout-Puissant"
+        },
+        {
+          "sephire": "Malkouth",
+          "sens": "Le Royaume",
+          "nom_divin": "Adonaï Mélek",
+          "traduction": "Le Seigneur Roi"
+        }
+      ],
+      "pages_sources": [
+        {
+          "page_pdf": 118,
+          "page_imprimee": "115"
+        }
+      ],
+      "chapitre_id": "chapitre-005",
+      "bloc_illustration": "chapitre-005-bloc-016",
+      "blocs_associes": [
+        "chapitre-005-bloc-015",
+        "chapitre-005-bloc-017",
+        "chapitre-005-bloc-018"
+      ],
+      "numero_original": "",
+      "renvoi_original": "« nous donnerons les correspondances traditionnelles entre les dix Séphires et les dix principaux noms donnés à la divinité » ; table des matières : « 1° Tableau de correspondances kabbalistiques »",
+      "statut": "a_verifier",
+      "incertitudes": [
+        "Les translittérations suivent le texte imprimé ; l'hébreu n'est pas transcrit.",
+        "La mention « Dieu des armées » figure en marge, à côté de Jéhovah Sabaoth.",
+        "Le numéro imprimé 115 se lit sur le titre courant vertical."
+      ]
+    },
+    {
+      "id": "illustration-006",
+      "type": "tableau",
+      "fichier": "illustrations/illustration-006.png",
+      "titre_original": "Les Séphires de... Correspondent à...",
+      "legende_originale": "",
+      "description_claude": "Tableau imprimé dans le sens de la largeur, en quatre colonnes : la Séphire, son sens, le chœur angélique en hébreu et en translittération, sa traduction.",
+      "commentaire_claude": "Ce deuxième tableau reprend les mêmes dix Séphiroth, sous un autre angle. Guaita l'a annoncé : il donne le sens réel des Séphiroth, c'est-à-dire leur fonction, plutôt que la traduction littérale de leur nom. Kether n'y est plus seulement la Couronne : elle devient la Providence équilibrante. En face de chaque Séphire se tient l'un des dix chœurs angéliques de la tradition hébraïque, des Haïoth ha-Kadosch, les Intelligences providentielles, jusqu'aux Ischim, les âmes glorifiées. C'est l'échelle de Jacob évoquée juste avant : chaque degré de l'émanation divine a ses ministres. Il faut noter une différence avec le premier tableau. Pour les trois Séphires inférieures, le premier tableau disait : Netzah, l'Éternité ; Hod, le Fondement ; Iesod, la Victoire. Celui-ci dit : Netzah, la Victoire de la Vie sur la Mort ; Hod, l'Éternité de l'Être ; Iesod, la Génération. Les mêmes notions de victoire, d'éternité et de fondement, ou de génération, circulent donc d'une Séphire à l'autre selon le tableau. C'est ce second classement que Guaita retient dans son commentaire du triple ternaire, où la Génération assure la Victoire en alimentant l'Éternité. Cette discordance figure telle quelle dans l'édition de mil huit cent quatre-vingt-dix.",
+      "transcription": [
+        {
+          "sephire": "Kether",
+          "sens": "La Providence équilibrante",
+          "choeur": "Haïoth ha-Kadosch",
+          "traduction": "Les Intelligences providentielles"
+        },
+        {
+          "sephire": "Hochmah",
+          "sens": "La divine Sagesse",
+          "choeur": "Ophanim",
+          "traduction": "Les Moteurs des roues étoilées"
+        },
+        {
+          "sephire": "Binah",
+          "sens": "L'Intelligence toujours active",
+          "choeur": "Aralim",
+          "traduction": "Les Puissants"
+        },
+        {
+          "sephire": "Hesed",
+          "sens": "La Miséricorde infinie",
+          "choeur": "Haschmalim",
+          "traduction": "Les Lucides"
+        },
+        {
+          "sephire": "Geburah",
+          "sens": "L'absolue Justice",
+          "choeur": "Séraphim",
+          "traduction": "Les Anges brûlant de zèle"
+        },
+        {
+          "sephire": "Tiphereth",
+          "sens": "L'immarcescible Beauté",
+          "choeur": "Malachim",
+          "traduction": "Les Rois de la splendeur"
+        },
+        {
+          "sephire": "Netzah",
+          "sens": "La Victoire de la Vie sur la Mort",
+          "choeur": "Élohim",
+          "traduction": "Les dieux (envoyés de Dieu)"
+        },
+        {
+          "sephire": "Hod",
+          "sens": "L'Éternité de l'Être",
+          "choeur": "Béné-Élohim",
+          "traduction": "Les fils des dieux"
+        },
+        {
+          "sephire": "Iesod",
+          "sens": "La génération, pierre angulaire de la stabilité",
+          "choeur": "Chéroubim",
+          "traduction": "Les ministrants du feu astral"
+        },
+        {
+          "sephire": "Malkouth",
+          "sens": "Le principe des Formes",
+          "choeur": "Ischim",
+          "traduction": "Les Âmes glorifiées"
+        }
+      ],
+      "pages_sources": [
+        {
+          "page_pdf": 124,
+          "page_imprimee": "121"
+        }
+      ],
+      "chapitre_id": "chapitre-005",
+      "bloc_illustration": "chapitre-005-bloc-023",
+      "blocs_associes": [
+        "chapitre-005-bloc-022",
+        "chapitre-005-bloc-024"
+      ],
+      "numero_original": "",
+      "renvoi_original": "« Le tableau que voici va fournir [...] les hiérarchies spirituelles (v. page 121) »",
+      "statut": "a_verifier",
+      "incertitudes": [
+        "Le renvoi « v. page 121 » est conservé ici et retiré du texte lu, la voix ne devant pas lire de numéro de page.",
+        "L'hébreu n'est pas transcrit."
+      ]
+    },
+    {
+      "id": "illustration-007",
+      "type": "schéma",
+      "fichier": "illustrations/illustration-007.png",
+      "titre_original": "",
+      "legende_originale": "",
+      "description_claude": "La figure se lit de haut en bas, le long d'un axe vertical en pointillé. Premier ternaire, celui du monde intellectuel : un triangle pointe en haut, avec Kether au sommet, Binah à gauche et Hochmah à droite. Juste en dessous, deuxième ternaire, celui du monde moral : un triangle pointe en bas, avec Geburah à gauche, Hesed à droite, et Tiphereth à la pointe inférieure. Plus bas encore, troisième ternaire, celui du monde astral, lui aussi pointe en bas : Netzah à gauche, Hod à droite, et Iesod à la pointe. Enfin Malkouth, seule, au bas de l'axe. Kether, Tiphereth et Iesod, placées sur l'axe, sont chacune marquées du signe de l'infini.",
+      "commentaire_claude": "Le schéma met en image ce que Guaita vient d'écrire. Seul le triangle supérieur représente la Trinité dans sa pureté : la Providence y équilibre la Sagesse et l'Intelligence. Les deux triangles inférieurs en sont les reflets, et c'est pourquoi ils ont la pointe en bas, comme l'image renversée d'un objet à la surface de l'eau. Dans chaque triangle, deux Séphires se font face, et la troisième, sur l'axe, les équilibre : dans le monde moral, la Beauté équilibre la Miséricorde et la Justice ; dans le monde astral, la Génération équilibre la Victoire et l'Éternité. L'axe central relie ainsi les points d'équilibre des trois mondes jusqu'à Malkouth, où l'ensemble se réalise dans le monde des formes. Une dernière remarque : dans la disposition la plus courante de l'arbre séphirothique, Netzah se place sous Hesed, et Hod sous Geburah. Ici, les deux sont permutés, Netzah passant du côté de Geburah.",
+      "pages_sources": [
+        {
+          "page_pdf": 125,
+          "page_imprimee": "122"
+        }
+      ],
+      "chapitre_id": "chapitre-005",
+      "bloc_illustration": "chapitre-005-bloc-026",
+      "blocs_associes": [
+        "chapitre-005-bloc-022",
+        "chapitre-005-bloc-025",
+        "chapitre-005-bloc-027"
+      ],
+      "numero_original": "",
+      "renvoi_original": "« le schéma bien connu du triple ternaire [...] (v. page 122) »",
+      "statut": "verifie",
+      "incertitudes": [
+        "La remarque sur la permutation de Netzah et Hod est un rapprochement de Claude avec la tradition, extérieur au livre."
+      ]
+    }
+  ]
+}

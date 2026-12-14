@@ -1,0 +1,11 @@
+*.jks
+*.keystore
+*.apk
+build/
+sdk/
+sauvegarde-*/
+src.avant-*/
+src.bak-*/
+*.avant-*
+outils/*.jar
+build-journal.txt

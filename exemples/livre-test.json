@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "document": {
+    "titre": "Mon premier livre de démonstration",
+    "auteurs": [
+      {
+        "nom": "Exemple",
+        "prenom": "Camille"
+      }
+    ],
+    "date_publication": "2026",
+    "editeur": null,
+    "source_url": null
+  },
+  "chapitres": [
+    {
+      "id": "ch_001",
+      "titre": "Introduction — Découvrir le lecteur",
+      "blocs": [
+        {
+          "id": "bloc_001",
+          "page_pdf": 3,
+          "page_imprimee": "1",
+          "texte_audio": "Bienvenue dans ce livre de démonstration. Ce premier chapitre permet de vérifier le titre, les informations du livre et les repères de pages.",
+          "a_vérifier": false
+        }
+      ]
+    },
+    {
+      "id": "ch_002",
+      "titre": "La bibliothèque — Retrouver ses lectures",
+      "blocs": [
+        {
+          "id": "bloc_002",
+          "page_pdf": 5,
+          "page_imprimee": "3",
+          "texte_audio": "Chaque chapitre conserve son vrai titre. Les repères de pages sont stockés séparément du texte : ils ne doivent donc pas être prononcés par la voix.",
+          "a_vérifier": false
+        }
+      ]
+    }
+  ]
+}
